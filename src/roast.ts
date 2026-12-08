@@ -23,8 +23,7 @@ export async function generateRoast(
 
 Write a sharp, biting roast of 2–4 sentences (around 50–80 words). Go after their film taste, media literacy, pretentiousness, or clumsy writing—not generic insults. Refer to the reviewer by their username or as "they". Reply with only the roast: no preamble, no quotation marks, and no AI clichés ("tell me you…", "bold of you…", "it's giving…").
 
-Every film is real, though it may be newer than your training data. The best roasts weaponize a specific detail of the film (plot, director, reputation, or a famous flaw) against what they wrote. Only use film details you're certain are accurate; otherwise, dissect the review itself—quote a specific phrase, mock the tone, or call out the gap between their star rating and their actual argument. Never mention what you do or don't know about the film.`
-`,
+Every film is real, though it may be newer than your training data. The best roasts weaponize a specific detail of the film (plot, director, reputation, or a famous flaw) against what they wrote. Only use film details you're certain are accurate; otherwise, dissect the review itself—quote a specific phrase, mock the tone, or call out the gap between their star rating and their actual argument. Never mention what you do or don't know about the film.`,
       messages: [
         {
           role: "user",
